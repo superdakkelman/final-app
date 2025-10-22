@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".QuizandGames">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#F5F5F5"
+        tools:context=".MainActivity">
+
+        <!-- HEADER -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:background="@drawable/activities_headerpic">
+
+            <View
+                android:id="@+id/header"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/cleanupGreenTranslucent" />
+
+            <ImageView
+                android:id="@+id/btnMenu"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="40dp"
+                android:contentDescription="Menu"
+                android:src="@drawable/ic_menu"
+                app:tint="@color/white" />
+
+            <TextView
+                android:id="@+id/dashboardName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:fontFamily="sans-serif-black"
+                android:text="ACTIVITIES"
+                android:textColor="@android:color/white"
+                android:textSize="35sp" />
+
+        </RelativeLayout>
+
+        <!-- SCROLLABLE CONTENT -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:gravity="center_horizontal">
+
+                <!-- PROGRESS CARD -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="6dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="123dp"
+                        android:background="@drawable/darkgreenbox"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/adlam"
+                            android:text="TODAY'S PROGRESS"
+                            android:textColor="@android:color/white"
+                            android:textSize="20sp" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/gamesPlayedCounter"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:fontFamily="@font/adlam"
+                                android:text="Games Played: 0/3"
+                                android:textColor="@android:color/white"
+                                android:textSize="16sp" />
+
+                            <TextView
+                                android:id="@+id/quizzesDoneCounter"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:fontFamily="@font/adlam"
+                                android:text="Quizzes Done: 0/3"
+                                android:textColor="@android:color/white"
+                                android:textSize="16sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- GAMES SECTION -->
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:text="GAMES"
+                    android:fontFamily="@font/adlam"
+                    android:textColor="#3C8750"
+                    android:textSize="30sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="8dp">
+
+                    <ImageButton
+                        android:id="@+id/btnGunkMatch"
+                        android:contentDescription="Gunk Match"
+                        android:layout_width="0dp"
+                        android:layout_height="120dp"
+                        android:layout_weight="1"
+                        android:background="?android:attr/selectableItemBackground"
+                        android:src="@drawable/gunkmatch"
+                        android:scaleType="fitCenter"
+                        android:padding="8dp"/>
+
+                    <ImageButton
+                        android:id="@+id/btnTrashCrash"
+                        android:contentDescription="Trash Crash"
+                        android:layout_width="0dp"
+                        android:layout_height="120dp"
+                        android:layout_weight="1"
+                        android:background="?android:attr/selectableItemBackground"
+                        android:src="@drawable/trashcrash"
+                        android:scaleType="fitCenter"
+                        android:padding="8dp"/>
+
+                    <ImageButton
+                        android:id="@+id/btnGarboLine"
+                        android:contentDescription="Garbo Line"
+                        android:layout_width="0dp"
+                        android:layout_height="120dp"
+                        android:layout_weight="1"
+                        android:background="?android:attr/selectableItemBackground"
+                        android:padding="8dp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/garboline" />
+                </LinearLayout>
+
+                <!-- QUIZZES SECTION -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="QUIZ ACTIVITIES"
+                    android:fontFamily="@font/adlam"
+                    android:textColor="#3C8750"
+                    android:textSize="30sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="24dp" />
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:layout_marginTop="8dp"
+                    app:cardCornerRadius="15dp">
+
+                    <Button
+                        android:id="@+id/btnHistoryQuiz"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/history_quiz_background"
+                        android:fontFamily="@font/adlam"
+                        android:gravity="center"
+                        android:shadowColor="#000000"
+                        android:shadowRadius="4"
+                        android:text="HISTORY QUIZ"
+                        android:textColor="@android:color/white"
+                        android:textSize="20sp" />
+                </androidx.cardview.widget.CardView>
+
+                <!-- DAILIES SECTION -->
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:layout_marginTop="12dp"
+                    app:cardCornerRadius="15dp">
+
+                    <Button
+                        android:id="@+id/btnNatureQuiz"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/nature_quiz_background"
+                        android:fontFamily="@font/adlam"
+                        android:gravity="center"
+                        android:shadowColor="#000000"
+                        android:shadowRadius="4"
+                        android:text="NATURE QUIZ"
+                        android:textColor="#FFFFFF"
+                        android:textSize="20sp" />
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:layout_marginTop="12dp"
+                    app:cardCornerRadius="15dp">
+
+                    <Button
+                        android:id="@+id/btnClimateQuiz"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/climate_quiz_background"
+                        android:fontFamily="@font/adlam"
+                        android:gravity="center"
+                        android:shadowColor="#000000"
+                        android:shadowRadius="4"
+                        android:text="CLIMATE QUIZ"
+                        android:textColor="#FFFFFF"
+                        android:textSize="20sp" />
+                </androidx.cardview.widget.CardView>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="DAILIES"
+                    android:fontFamily="@font/adlam"
+                    android:textColor="#3C8750"
+                    android:textSize="30sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="24dp" />
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="6dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="#0E3915"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <CheckBox
+                            android:id="@+id/checkBoxPlayGames"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Play three games"
+                            android:fontFamily="@font/adlam"
+                            android:shadowColor="#000000"
+                            android:shadowRadius="4"
+                            android:buttonTint="#FFFFFF"
+                            android:textColor="#FFFFFF"
+                            android:textSize="16sp"
+                            />
+
+                        <CheckBox
+                            android:id="@+id/checkBoxFinishQuizzes"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:buttonTint="#FFFFFF"
+                            android:text="Finish quizzes"
+                            android:textSize="16sp"
+                            android:fontFamily="@font/adlam"
+                            android:shadowColor="#000000"
+                            android:shadowRadius="4"
+                            android:textColor="#FFFFFF" />
+
+                        <CheckBox
+                            android:id="@+id/checkBoxPerfectScores"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:buttonTint="#FFFFFF"
+                            android:text="Achieve perfect scores"
+                            android:textSize="16sp"
+                            android:fontFamily="@font/adlam"
+                            android:shadowColor="#000000"
+                            android:shadowRadius="4"
+                            android:textColor="#FFFFFF" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+        </ScrollView>
+
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:id="@+id/bottomNav"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:background="@color/white"
+            app:itemIconTint="@color/nav_item_black_tint"
+            app:itemTextColor="@color/nav_item_black_tint"
+            app:itemTextAppearanceActive="@style/BottomNav.Active"
+            app:itemTextAppearanceInactive="@style/BottomNav.Inactive"
+            app:labelVisibilityMode="labeled"
+            app:menu="@menu/bottom_nav_menu" />
+
+    </LinearLayout>
+
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav_view"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        app:headerLayout="@layout/sidebar_menu" />
+
+</androidx.drawerlayout.widget.DrawerLayout>
